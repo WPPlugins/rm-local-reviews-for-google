@@ -1,0 +1,77 @@
+.rmgr-admin .rmgr-ver { font-size: 12px; font-weight: 400; color: #646970; margin-left: 8px; }
+.rmgr-admin .rmgr-status { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #e10600; padding: 12px 16px; margin: 16px 0; }
+.rmgr-admin .rmgr-status p { margin: 4px 0; }
+.rmgr-admin .rmgr-err { color: #b32d2e; }
+.rmgr-admin .rmgr-finder { margin-top: 8px; }
+.rmgr-admin #rmgr-results { margin: 8px 0 0; }
+.rmgr-admin #rmgr-results li { margin: 4px 0; }
+.rmgr-admin .rmgr-radio { display: inline-block; margin: 2px 0; }
+.rmgr-admin .rmgr-codes code { user-select: all; }
+.rmgr-admin .rmgr-table td { vertical-align: middle; }
+.rmgr-admin .rmgr-author { display: flex; align-items: center; gap: 8px; min-width: 180px; }
+.rmgr-admin .rmgr-author img { border-radius: 50%; }
+.rmgr-admin .rmgr-stars { color: #e8a317; white-space: nowrap; letter-spacing: 1px; }
+.rmgr-admin .rmgr-tag { display: inline-block; margin-left: 6px; font-size: 11px; color: #646970; }
+.rmgr-admin input[type="color"] { width: 44px; height: 30px; padding: 0 2px; vertical-align: middle; }
+.rmgr-admin .rmgr-inline { margin: -8px 0 16px; }
+.rmgr-admin .rmgr-manual-form .form-table th { width: 200px; }
+.rmgr-admin .rmgr-collect { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; background: #fff; border: 1px solid #c3c4c7; padding: 16px; max-width: 960px; }
+.rmgr-admin .rmgr-collect__qr { width: 200px; height: 200px; flex: none; }
+.rmgr-admin .rmgr-collect__qr svg { width: 100%; height: 100%; display: block; }
+.rmgr-admin .rmgr-collect__info { flex: 1 1 360px; min-width: 0; }
+.rmgr-admin .rmgr-copy { display: flex; gap: 8px; margin: 6px 0 12px; }
+.rmgr-admin .rmgr-collect__btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.rmgr-admin .rmgr-pro { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #2fd4d9; padding: 4px 16px 12px; max-width: 960px; }
+.rmgr-admin .rmgr-ok { color: #00733a; font-weight: 600; }
+.rmgr-admin .rmgr-reply-box summary { cursor: pointer; color: #2271b1; }
+.rmgr-admin .rmgr-reply-box textarea { width: 100%; margin: 6px 0; }
+.rmgr-admin .rmgr-reply-text { margin-top: 6px; padding: 6px 8px; background: #f6f7f7; border-left: 3px solid #c3c4c7; font-size: 12px; }
+.rmgr-admin .rmgr-stats { display: flex; flex-wrap: wrap; gap: 24px; background: #fff; border: 1px solid #c3c4c7; padding: 16px; max-width: 960px; }
+.rmgr-admin .rmgr-stats h3 { margin: 0 0 8px; font-size: 14px; }
+.rmgr-admin .rmgr-dist { flex: 1 1 280px; }
+.rmgr-admin .rmgr-dist__row { display: grid; grid-template-columns: 32px 1fr 48px; gap: 8px; align-items: center; margin: 4px 0; }
+.rmgr-admin .rmgr-dist__bar { height: 10px; background: #f0f0f1; border-radius: 5px; overflow: hidden; }
+.rmgr-admin .rmgr-dist__bar span { display: block; height: 100%; background: #e8a317; }
+.rmgr-admin .rmgr-kpis { flex: 1 1 280px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.rmgr-admin .rmgr-kpi { border: 1px solid #dcdcde; padding: 10px; }
+.rmgr-admin .rmgr-kpi strong { display: block; font-size: 22px; line-height: 1.2; }
+.rmgr-admin .rmgr-trend { flex: 1 1 100%; }
+.rmgr-admin .rmgr-trend__bars { display: flex; align-items: flex-end; gap: 6px; height: 120px; border-bottom: 1px solid #dcdcde; }
+.rmgr-admin .rmgr-trend__bars div { flex: 1; background: #e10600; min-height: 2px; position: relative; }
+.rmgr-admin .rmgr-trend__labels { display: flex; gap: 6px; font-size: 11px; color: #646970; }
+.rmgr-admin .rmgr-trend__labels span { flex: 1; text-align: center; }
+
+/* ---------- Kreator ---------- */
+.rmgr-wiz { max-width: 980px; }
+.rmgr-wiz__steps { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 18px 0; padding: 0; counter-reset: none; }
+.rmgr-wiz__steps li { display: flex; align-items: center; gap: 8px; margin: 0; padding: 6px 12px 6px 6px; border-radius: 999px; background: #fff; border: 1px solid #dcdcde; color: #50575e; font-weight: 500; }
+.rmgr-wiz__steps li span { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #f0f0f1; font-size: 12px; }
+.rmgr-wiz__steps li.is-current { border-color: #e10600; color: #1d2327; }
+.rmgr-wiz__steps li.is-current span { background: #e10600; color: #fff; }
+.rmgr-wiz__steps li.is-done span { background: #00a32a; color: #fff; }
+.rmgr-wiz__card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 24px 28px; }
+.rmgr-wiz__card h2 { margin-top: 0; font-size: 20px; }
+.rmgr-wiz__list { list-style: disc; padding-left: 20px; }
+.rmgr-wiz__how { padding-left: 20px; line-height: 1.7; }
+.rmgr-wiz__how li { margin-bottom: 6px; }
+.rmgr-wiz__nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 24px; padding-top: 16px; border-top: 1px solid #f0f0f1; }
+.rmgr-wiz__ok { padding: 12px 14px; border-left: 4px solid #00a32a; background: #f0f6f0; margin-bottom: 8px; }
+.rmgr-wiz__opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px 32px; }
+.rmgr-wiz__opts fieldset label { line-height: 2; }
+.rmgr-wiz__preview { padding: 24px; border: 1px dashed #c3c4c7; border-radius: 8px; background: #fff; overflow: hidden; }
+.rmgr-wiz__preview.is-dark { background: #1d2327; }
+.rmgr-wiz__ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.rmgr-wiz__ways > div { border: 1px solid #f0f0f1; border-radius: 6px; padding: 4px 16px; }
+.rmgr-wiz__skip { color: #646970; }
+/* ---------- Pomoc ---------- */
+.rmgr-help { max-width: 900px; }
+.rmgr-help__toc { columns: 2; background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 14px 18px 14px 34px; }
+.rmgr-help section { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 6px 22px 14px; margin: 16px 0; }
+.rmgr-help details { border-top: 1px solid #f0f0f1; padding: 8px 0; }
+.rmgr-help summary { cursor: pointer; font-weight: 600; }
+.rmgr-help code { font-size: 12px; }
+@media (max-width: 782px) { .rmgr-help__toc { columns: 1; } .rmgr-wiz__card { padding: 16px; } }
+.rmgr-help section ul { list-style: disc; padding-left: 20px; }
+.rmgr-help section li { margin-bottom: 6px; }
+.rmgr-help .rmgr-ver, .rmgr-wiz .rmgr-ver { font-size: 13px; color: #646970; font-weight: 400; }
+.rmgr-toplinks { margin: -4px 0 12px; }

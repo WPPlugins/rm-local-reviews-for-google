@@ -1,0 +1,15 @@
+@page { size: A6 portrait; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Archivo, "Helvetica Neue", Arial, sans-serif; color: #0d0d0d; background: #ececec; }
+.bar { padding: 12px 16px; background: #fff; border-bottom: 1px solid #ddd; display: flex; gap: 12px; align-items: center; font-size: 14px; }
+.bar button { font: inherit; font-weight: 700; padding: 10px 18px; border-radius: 999px; border: 0; background: var(--rmgr-accent, #e10600); color: #fff; cursor: pointer; }
+.card { width: 105mm; height: 148mm; margin: 16px auto; background: #fff; padding: 10mm 9mm; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.logo { max-height: 14mm; max-width: 60mm; object-fit: contain; }
+.name { font-weight: 800; font-size: 13pt; margin-top: 3mm; }
+h1 { font-size: 20pt; line-height: 1.1; margin: 6mm 0 2mm; font-weight: 900; letter-spacing: -0.02em; }
+.stars { color: #e8a317; font-size: 18pt; letter-spacing: 2px; }
+p { font-size: 10.5pt; line-height: 1.4; margin: 2mm 0; }
+#qr { width: 46mm; height: 46mm; margin: 4mm auto; }
+#qr svg { width: 100%; height: 100%; display: block; }
+.how { font-size: 9pt; color: #3a3a3a; margin-top: auto; }
+@media print { body { background: #fff; } .bar { display: none; } .card { margin: 0; } }
