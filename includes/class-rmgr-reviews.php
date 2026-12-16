@@ -434,7 +434,8 @@ class RMGR_Reviews {
 					<section class="rmgr-card"><h2 class="rmgr-card__title"><?php esc_html_e( 'Owner\'s reply', 'rm-local-reviews-for-google' ); ?></h2>
 					<?php if ( 'pro' !== $data['tier'] ) : ?>
 						<p><?php esc_html_e( 'Replying to reviews from the WordPress dashboard is available in the Pro version. In the Free version, you reply in your Google Business Profile.', 'rm-local-reviews-for-google' ); ?></p>
-						<p><a class="button" href="<?php echo esc_url( RMGR_Help::url( 'pro' ) ); ?>"><?php esc_html_e( 'What is the Pro version', 'rm-local-reviews-for-google' ); ?></a></p>
+						<p><a class="button" href="<?php echo esc_url( RMGR_Help::url( 'pro' ) ); ?>"><?php esc_html_e( 'What is the Pro version', 'rm-local-reviews-for-google' ); ?></a>
+						<a class="button button-primary" href="https://plugins.redmustang.pl/rm-google-reviews/" target="_blank" rel="noopener"><?php esc_html_e( 'Get Pro', 'rm-local-reviews-for-google' ); ?> →</a></p>
 					<?php else : ?>
 						<p><?php esc_html_e( 'Replying is not available right now – check the Google connection in Settings.', 'rm-local-reviews-for-google' ); ?></p>
 					<?php endif; ?></section>

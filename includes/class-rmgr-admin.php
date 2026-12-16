@@ -159,6 +159,7 @@ class RMGR_Admin {
 			<h2><?php esc_html_e( 'Pro version', 'rm-local-reviews-for-google' ); ?></h2>
 			<p><?php esc_html_e( 'The free version shows the 10 newest reviews. The RM Local Reviews for Google Pro add-on fetches all reviews from your profile, shows owner replies, lets you reply to reviews from the WordPress dashboard and calculates full statistics.', 'rm-local-reviews-for-google' ); ?>
 			<a href="<?php echo esc_url( RMGR_Help::url( 'pro' ) ); ?>"><?php esc_html_e( 'More in Help', 'rm-local-reviews-for-google' ); ?></a></p>
+			<p><a class="button button-primary" href="https://plugins.redmustang.pl/rm-google-reviews/" target="_blank" rel="noopener"><?php esc_html_e( 'Get Pro', 'rm-local-reviews-for-google' ); ?> →</a></p>
 		</div>
 		<?php
 	}
@@ -235,7 +236,8 @@ class RMGR_Admin {
 				</nav>
 			</div>
 			<?php if ( ! $is_pro ) : ?>
-				<p class="rmgr-muted"><?php esc_html_e( 'In the Free version, statistics are calculated from the 10 newest reviews fetched from Google. The Pro version shows the full history, reply rate and response time.', 'rm-local-reviews-for-google' ); ?></p>
+				<p class="rmgr-muted"><?php esc_html_e( 'In the Free version, statistics are calculated from the 10 newest reviews fetched from Google. The Pro version shows the full history, reply rate and response time.', 'rm-local-reviews-for-google' ); ?>
+				<a href="https://plugins.redmustang.pl/rm-google-reviews/" target="_blank" rel="noopener"><?php esc_html_e( 'Get Pro', 'rm-local-reviews-for-google' ); ?> →</a></p>
 			<?php endif; ?>
 			<div class="rmgr-kpis">
 				<div class="rmgr-kpi"><strong><?php echo (int) $n; ?></strong><?php esc_html_e( 'new reviews in the period', 'rm-local-reviews-for-google' ); ?></div>

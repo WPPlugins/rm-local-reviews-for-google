@@ -3,7 +3,7 @@
  * Plugin Name:       RM Local Reviews for Google
  * Plugin URI:        https://plugins.redmustang.pl/rm-google-reviews/
  * Description:       Show reviews from your Google Business Profile (with reviewer photos) on your WordPress site. Sign in with your Google account – no API key and no Google Cloud project needed.
- * Version:           0.7.5
+ * Version:           0.7.6
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            REDMUSTANG®
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RMGR_VERSION', '0.7.5' );
+define( 'RMGR_VERSION', '0.7.6' );
 define( 'RMGR_FILE', __FILE__ );
 define( 'RMGR_DIR', plugin_dir_path( __FILE__ ) );
 define( 'RMGR_URL', plugin_dir_url( __FILE__ ) );

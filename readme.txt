@@ -1,14 +1,14 @@
 === RM Local Reviews for Google ===
 Contributors: redmustangplugins
-Tags: google reviews, reviews, testimonials, google business profile, review widget
+Tags: google reviews, review widget, google business profile, testimonials, reviews
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.7.5
+Stable tag: 0.7.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Google reviews from your Business Profile (with reviewer photos) on your WordPress site. Sign in with Google – no API key needed.
+Show your Google Business Profile reviews with reviewer photos on your site. Sign in with Google, no API key, no external scripts.
 
 == Description ==
 
@@ -54,6 +54,50 @@ On your site the plugin keeps a copy of the reviews for at most 30 days; if the 
 2. The setup wizard starts on its own: click "Connect with Google", sign in with the account that manages the profile, and pick the business.
 3. Add the "Google Reviews" Elementor widget or the "Google Reviews" Gutenberg block (or the shortcode).
 
+== Frequently Asked Questions ==
+
+= Do I need a Google API key or a Google Cloud project? =
+
+No. You sign in with the Google account that manages your Business Profile and pick the business. The connection runs through the RM Local service (see "External services").
+
+= Are reviewer photos shown? =
+
+Yes. By default the plugin downloads each photo once when reviews are fetched and serves it from your own uploads folder, so visitors' browsers make no requests to Google for photos. You can change this in Appearance.
+
+= Does it load external scripts or slow down my site? =
+
+No external scripts and no jQuery. The plugin's style and script load only on pages where reviews are shown. Reviews are stored on your site and refreshed every 2 weeks, or when you click "Fetch reviews now".
+
+= Which data is sent to the RM Local service? =
+
+Only what is described in "External services": your site address, the connection ID and secret, and the plugin version. Reviews are passed through to your site and are not stored by the service. If you publish reviews, check them against your own privacy policy.
+
+= How many reviews can I show? =
+
+On the free plan of the RM Local service you get the rating, the review count and the 10 newest reviews. All reviews and owner replies need the optional paid plan used by the separate Pro add-on.
+
+= Can I hide a review or show only the good ones? =
+
+You can hide selected reviews manually, set a minimum rating and show only reviews with text. Please keep the display honest and do not use these options to hide all critical reviews.
+
+= Does it work with Elementor and the block editor? =
+
+Yes. There is a "Google Reviews" Elementor widget, a block editor block with a preview and the [rm_google_reviews] shortcode.
+
+= Does it add star ratings to Google search results? =
+
+No. The plugin does not add AggregateRating structured data, because Google does not show stars for reviews a business publishes about itself and such markup may be treated as spam.
+
+== Screenshots ==
+
+1. Card grid layout on the front end, with reviewer photos.
+2. Dark theme carousel.
+3. Review list layout.
+4. Masonry layout.
+5. Reviews screen: filter, hide and manage reviews.
+6. Appearance screen: 8 layouts, 4 themes, live preview.
+7. Collect reviews: review link and QR code.
+
 == Shortcode ==
 
 [rm_google_reviews]                          panel: rating + scrolling reviews
@@ -66,6 +110,9 @@ Attributes: layout (panel, carousel, grid, masonry, list, quote, badge, floating
 The plugin does not add structured data with a rating (AggregateRating). Google does not show stars in results for reviews a business publishes about itself on its own site, and such markup may be treated as spam.
 
 == Changelog ==
+
+= 0.7.6 =
+* Added "Get Pro" links to Settings, Reviews, Help and Overview pages for easy access to the Pro version.
 
 = 0.7.5 =
 * Reviewer photos are now stored on your own server by default (new installations).

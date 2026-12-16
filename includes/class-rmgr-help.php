@@ -169,6 +169,7 @@ class RMGR_Help {
 				<h2><?php echo esc_html( $toc['pro'] ); ?></h2>
 				<p><?php esc_html_e( 'The optional RM Local Reviews for Google Pro add-on uses the paid plan of the RM Local service: it fetches all reviews and owner replies and can refresh them as often as every hour. The Google connection stays the same – you do not configure anything again.', 'rm-local-reviews-for-google' ); ?></p>
 				<p><?php esc_html_e( 'After opening a review in the Reviews tab, you can write a reply, save a draft or publish it on Google. If someone has changed the reply on Google in the meantime, the plugin will show both versions and ask whether to replace it. Statistics in the Overview additionally show the share of reviews with a reply and the response time.', 'rm-local-reviews-for-google' ); ?></p>
+				<p><a class="button button-primary" href="https://plugins.redmustang.pl/rm-google-reviews/" target="_blank" rel="noopener"><?php esc_html_e( 'Get Pro', 'rm-local-reviews-for-google' ); ?> →</a></p>
 			</section>
 
 			<section id="prywatnosc">
